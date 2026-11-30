@@ -1,4 +1,41 @@
-/* 通用样式 */
+/* ============================================================
+   页面顶部通栏文字区域 —— 多个 index.html 共用
+   ============================================================ */
+.hero {
+  padding: 4rem 5%;
+  text-align: center;
+  margin-bottom: 2rem;
+  background-color: #f6f7fa;
+  background-image:
+    linear-gradient(rgba(51, 51, 51, .04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(51, 51, 51, .04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+/* 文章视频列表通用样式 */
 .container {
   max-width: 1400px;
   margin: 0 auto;
@@ -56,4 +93,58 @@
   width: 16px;
   height: 16px;
   fill: currentColor;
+}
+
+/* ============================================================
+   页面搜索框 —— 多个列表页面index.html共用
+   ============================================================ */
+
+.search-bar {
+  display: flex;
+  gap: 6px;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  height: 50px;
+  padding: 0 18px;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  font-size: 14.5px;
+  outline: none;
+  box-shadow: 0 8px 22px rgba(51, 51, 51, .06);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.search-bar input::placeholder {
+  color: #999;
+}
+
+.search-bar input:focus {
+  border-color: rgba(78, 110, 242, .55);
+  box-shadow: 0 8px 24px rgba(51, 51, 51, .08), 0 0 0 4px rgba(78, 110, 242, .12);
+}
+
+.search-bar button {
+  height: 50px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(78, 110, 242, .24);
+  transition: transform .15s, background .15s;
+}
+
+.search-bar button:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
 }

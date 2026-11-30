@@ -12,47 +12,11 @@
   color: var(--text);
 }
 
-.search-bar {
-  display: flex;
-  max-width: 600px;
-  margin: 0 auto 1.5rem;
-  background: var(--card-bg);
-  border-radius: 50px;
-  overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-  border: var(--border);
-}
-
-.search-bar input {
-  flex: 1;
-  padding: 1rem 1.5rem;
-  border: none;
-  background: transparent;
-  color: var(--text);
-  font-size: 1rem;
-  height: auto;
-}
-
-.search-bar input:focus {
-  outline: none;
-}
-
 .search-bar button {
-  padding: 1rem 1.8rem;
-  border: none;
-  background: var(--accent);
-  color: white;
-  cursor: pointer;
-  transition: var(--transition);
-  font-weight: 600;
   display: flex;
   align-items: center;
   gap: 0.5rem;
   white-space: nowrap;
-}
-
-.search-bar button:hover {
-  background: var(--accent-dark);
 }
 
 .search-bar button svg {
@@ -341,19 +305,6 @@
     grid-template-columns: 1fr;
   }
 
-  .search-bar {
-    flex-direction: row;
-    border-radius: 8px;
-  }
-
-  .search-bar input {
-    padding: 0.8rem 1rem;
-  }
-
-  .search-bar button {
-    padding: 0.8rem 1.2rem;
-  }
-
   .list-item-header {
     flex-direction: column;
     align-items: flex-start;
@@ -369,10 +320,6 @@
 @media (max-width: 480px) {
   .search-bar button span {
     display: none;
-  }
-
-  .search-bar button {
-    padding: 0.8rem;
   }
 
   .search-bar button svg {

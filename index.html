@@ -5,8 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AE极客工坊 - After Effects专业技巧与教程</title>
-
-    <!-- CSS文件 -->
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/header.css">
@@ -14,6 +12,7 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/responsive.css">
+
     <script>
         var _hmt = _hmt || [];
         (function () {
@@ -23,380 +22,264 @@
             s.parentNode.insertBefore(hm, s);
         })();
     </script>
-
 </head>
 
-<body>
-
-    <!-- <header>
-        <nav class="navbar">
-            <div class="logo-row">
-                <a href="index.html" class="logo">
-                    <div class="logo-icon">AE</div>
-                    <span>极客工坊</span>
-                </a>
-            </div>
-
-            <div class="nav-links-row">
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">首页</a></li>
-                    <li><a href="./content/ae-effects/index.html">AE特效</a></li>
-                    <li><a href="./content/ae-expressions/index.html">AE表达式</a></li>
-                    <li><a href="./content/ae-scripting/index.html">AE脚本</a></li>
-                    <li><a href="./content/ae-plugins/index.html">AE插件</a></li>
-                    <li><a href="./content/software/index.html">软件指南</a></li>
-                    <li><a href="./content/downloads/index.html">资源下载</a></li>
-                    <li><a href="about.html">关于</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header> -->
+<body class="hp">
 
     <div data-include-header="templates/header.html"></div>
 
-    <!-- 英雄区域 -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>探索After Effects的<span>无限可能</span></h1>
-            <p>专业教程、高级技巧和创意灵感，帮助您提升视频特效、动态图形设计和插件开发技能</p>
+    <main class="hp">
 
-            <div class="search-bar">
-                <input type="text" id="search-input" placeholder="搜索全站教程、技巧或资源...">
-                <button onclick="performSearch()">搜索</button>
+        <!-- ========== Hero 通栏 ========== -->
+        <section class="hp-hero">
+            <div class="hp-hero__inner">
+                <h1 class="hp-title">探索 After Effects 的<br><span>可编程边界与自动化工作流</span></h1>
+                <p class="hp-desc">
+                    表达式、脚本、插件与桌面软件开发，只沉淀能跑通、能复用的内容。
+                </p>
+
+                <form class="hp-search" onsubmit="performSearch(); return false;">
+                    <input type="text" id="search-input" placeholder="搜索教程 / 脚本 / 插件...">
+                    <button type="submit">搜索</button>
+                </form>
+
+                <div class="hp-tags">
+                    <span>effects</span>
+                    <span>expression</span>
+                    <span>extendscript</span>
+                    <span>uxp</span>
+                    <span>desktop</span>
+                    <span>ai</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 公告条 ========== -->
+        <div class="hp-notice">
+            <div class="hp-notice__inner">
+                <span class="hp-notice__tag">公告</span>
+                <span class="hp-notice__text">四套开发课程已上线，按方向选择，从表达式到插件开发全覆盖。购买或咨询请扫右下角二维码</span>
+                <!-- <a class="hp-notice__link" href="./content/ae-plugins/index.html">查看 →</a> -->
             </div>
         </div>
-    </section>
 
-    <!-- 精选文章 -->
-    <section class="container">
-        <div class="section-title">
-            <span>精选教程</span>
-        </div>
-
-        <div class="articles-grid">
-            <!-- 文章卡片 1 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-effects/index.html">
-                        <img src="./assets/images/home/Choiceness_2025_0101.jpg" alt="AE特效教程">
-                    </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">特效教程</span>
-                    <h3><a href="./content/ae-effects/index.html">高级炫酷的特效技巧商业实战</a></h3>
-                    <p>由浅入深学习如何创建令人惊叹的效果，提升您的视觉项目质量...</p>
-                    <a href="./content/ae-effects/index.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2015-06-15</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 文章卡片 2 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-expressions/index.html">
-                        <img src="./assets/images/home/Choiceness_2025_0102.jpg" alt="AE表达式">
-                    </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">表达式</span>
-                    <h3><a href="./content/ae-expressions/index.html">掌握AE表达式：从入门到精通</a></h3>
-                    <p>了解如何利用表达式自动化动画流程，节省时间并创建复杂动画...</p>
-                    <a href="./content/ae-expressions/index.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2020-10-10</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 文章卡片 3 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-scripting/index.html">
-                        <img src="./assets/images/home/Choiceness_2025_0103.jpg" alt="AE脚本开发">
-                    </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">脚本开发</span>
-                    <h3><a href="./content/ae-scripting/index.html">ExtendScript入门：自定义你的AE工作流</a></h3>
-                    <p>学习如何编写自己的AE脚本，自动化重复任务并提高工作效率...</p>
-                    <a href="./content/ae-scripting/index.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2021-10-05</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 文章卡片 4 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-plugins/index.html">
-                        <img src="./assets/images/home/Choiceness_2025_0104.jpg" alt="AE插件开发">
-                    </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">插件开发</span>
-                    <h3><a href="./content/ae-plugins/index.html">开发你的第一个AE插件：完整指南</a></h3>
-                    <p>深入了解After Effects插件开发的世界，从设置开发环境到发布...</p>
-                    <a href="./content/ae-plugins/index.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2025-09-01</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 文章卡片 5 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/software/index.html">
-                        <img src="./assets/images/home/Choiceness_2025_0105.jpg" alt="软件应用">
-                    </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">软件应用</span>
-                    <h3><a href="./content/software/index.html">开发影视后期相关桌面应用，高效协作</a></h3>
-                    <p>掌握AE、PR等软件相关的桌面应用的开发，大幅提升影视后期创作效率。...</p>
-                    <a href="./content/software/index.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2022-09-28</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- 特色文章 -->
-    <section class="featured">
-        <div class="container">
-            <div class="section-title">
-                <span>本站特色</span>
-                <!-- <a href="featured.html" class="view-all">查看全部</a> -->
+        <!-- ========== 第一个内容区：四条主线 ========== -->
+        <section class="hp-sec">
+            <div class="hp-sec__head">
+                <span class="hp-sec__eyebrow">核心方向</span>
+                <h2>四条核心主线</h2>
+                <p>本站长期聚焦这四个方向，每个方向都有独立索引页和完整教程体系。</p>
             </div>
 
-            <article class="featured-article">
-                <div class="featured-img">
-                    <a href="./content/ae-plugins/plg_basic_001.html">
-                        <img src="./assets/images/home/feature_plugin_dev20250101.jpg" alt="AE插件开发">
-                    </a>
-                </div>
-                <div class="featured-content">
-                    <span class="category">插件开发</span>
-                    <h2><a href="./content/ae-plugins/plg_basic_001.html">开发你的第一个UXP插件：完整指南</a></h2>
-                    <p>深入了解After Effects插件开发的世界。从设置开发环境到发布你的第一个插件，本教程将带你一步步完成整个过程...</p>
-                    <p>学习JS、CSS、HTML基础、UXP-API的核心概念以及如何创建具有实用功能的插件。无论你是初学者还是有经验的开发者，这篇文章都将为你提供宝贵的指导。</p>
-                    <a href="./content/ae-plugins/plg_basic_001.html" class="read-more">
-                        阅读完整教程
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2026-02-01</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
+            <div class="hp-paths">
+                <a class="hp-path" href="./content/ae-expressions/index.html">
+                    <span class="hp-path__no">01</span>
+                    <span class="hp-path__icon">
+                        <img src="./assets/images/home/path-expression.jpg" alt="AE 表达式">
+                    </span>
+                    <h3>AE 表达式</h3>
+                    <p>用表达式驱动动画，把重复关键帧交给逻辑。</p>
+                    <span class="hp-path__meta">expression</span>
+                </a>
 
-    <!-- 下载中心 -->
-    <section class="container">
-        <div class="section-title">
-            <span>资源下载</span>
-            <!-- <a href="downloads/index.html" class="view-all">查看全部</a> -->
-        </div>
+                <a class="hp-path" href="./content/ae-scripting/index.html">
+                    <span class="hp-path__no">02</span>
+                    <span class="hp-path__icon">
+                        <img src="./assets/images/home/path-scripting.jpg" alt="AE 脚本">
+                    </span>
+                    <h3>AE 脚本</h3>
+                    <p>ExtendScript 系统教程，把重复劳动交给代码。</p>
+                    <span class="hp-path__meta">extendscript</span>
+                </a>
 
-        <div class="downloads">
-            <div class="downloads-grid">
-                <!-- 下载项目 1 -->
-                <div class="download-item">
-                    <div class="download-icon">⚙️</div>
-                    <h3>AE脚本合集</h3>
-                    <p>包含60+个实用AE脚本，持续更新，提高您的工作效率</p>
-                    <a href="./content/downloads/index.html" class="download-btn">查看</a>
+                <a class="hp-path" href="./content/ae-plugins/index.html">
+                    <span class="hp-path__no">03</span>
+                    <span class="hp-path__icon">
+                        <img src="./assets/images/home/path-uxp.jpg" alt="UXP 插件">
+                    </span>
+                    <h3>UXP 插件</h3>
+                    <p>覆盖 AE 与 PR 的插件开发，把工作流封装成可复用工具。</p>
+                    <span class="hp-path__meta">uxp · ae / pr</span>
+                </a>
+
+                <a class="hp-path" href="./content/software/index.html">
+                    <span class="hp-path__no">04</span>
+                    <span class="hp-path__icon">
+                        <img src="./assets/images/home/path-desktop.jpg" alt="桌面软件">
+                    </span>
+                    <h3>桌面软件</h3>
+                    <p>面向影视后期的桌面应用开发与工具集成。</p>
+                    <span class="hp-path__meta">desktop</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ========== 第二个内容区：AI 协作 ========== -->
+        <section class="hp-sec hp-sec--ai">
+            <div class="hp-sec__head">
+                <span class="hp-sec__eyebrow">AI 协作</span>
+                <h2>AI 正在改变后期制作的协作方式</h2>
+                <p>不鼓吹一键成片，只关注 AI 在真实项目里能替你做掉哪些活、怎么和现有流程接上。</p>
+            </div>
+
+            <div class="hp-ai">
+                <div class="hp-ai__item">
+                    <span class="hp-ai__tag">preprocess</span>
+                    <h3>AI 辅助素材预处理</h3>
+                    <p>自动分类、标记与代理生成，让素材进入 AE 之前就已经整理好。</p>
                 </div>
 
-                <!-- 下载项目 2 -->
-                <div class="download-item">
-                    <div class="download-icon">🔄</div>
+                <div class="hp-ai__item">
+                    <span class="hp-ai__tag">generate</span>
+                    <h3>生成内容接入合成</h3>
+                    <p>AI 生成的图像、视频与音频素材接入 AE 合成，补足实拍难以完成的部分。</p>
+                </div>
+
+                <div class="hp-ai__item">
+                    <span class="hp-ai__tag">mcp</span>
+                    <h3>AI / MCP 接入工作流</h3>
+                    <p>通过 MCP 让 AI 调用 AE、PR 与外部工具的能力，把协作落到具体制作环节。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 第三个内容区：资源库 ========== -->
+        <section class="hp-sec">
+            <div class="hp-sec__head">
+                <span class="hp-sec__eyebrow">资源库</span>
+                <h2>长期维护的工具与资源</h2>
+                <p>脚本、模板、插件、工具包与软件，统一入口，持续更新。</p>
+            </div>
+
+            <div class="hp-res">
+                <a class="hp-res__item" href="./content/downloads/index.html">
+                    <span class="hp-res__icon">
+                        <img src="./assets/images/home/res-scripts.jpg" alt="脚本合集">
+                    </span>
+                    <h3>脚本合集</h3>
+                    <p>实用脚本与自动化工具，覆盖常见工作流场景。</p>
+                    <span class="hp-res__go">下载 →</span>
+                </a>
+
+                <a class="hp-res__item" href="./content/downloads/index.html">
+                    <span class="hp-res__icon">
+                        <img src="./assets/images/home/res-templates.jpg" alt="项目模板">
+                    </span>
                     <h3>项目模板</h3>
-                    <p>30+个专业级AE工程模板，可直接使用</p>
-                    <a href="./content/downloads/index.html" class="download-btn">查看</a>
-                </div>
+                    <p>可直接使用的 AE 工程模板，适合学习与二次创作。</p>
+                    <span class="hp-res__go">下载 →</span>
+                </a>
 
-                <!-- 下载项目 3 - UXP插件 -->
-                <div class="download-item">
-                    <div class="download-icon">🧩</div>
-                    <h3>UXP插件</h3>
-                    <p>增强Adobe生态系统的扩展功能和工具集</p>
-                    <a href="./content/downloads/index.html" class="download-btn">查看</a>
-                </div>
+                <a class="hp-res__item" href="./content/downloads/index.html">
+                    <span class="hp-res__icon">
+                        <img src="./assets/images/home/res-uxp.jpg" alt="UXP 插件">
+                    </span>
+                    <h3>UXP 插件</h3>
+                    <p>本站开发与整理的 Adobe 扩展工具，提升效率。</p>
+                    <span class="hp-res__go">下载 →</span>
+                </a>
 
-                <!-- 下载项目 4 - 工具包 -->
-                <div class="download-item">
-                    <div class="download-icon">🧰</div>
+                <a class="hp-res__item" href="./content/downloads/index.html">
+                    <span class="hp-res__icon">
+                        <img src="./assets/images/home/res-toolkit.jpg" alt="工具包">
+                    </span>
                     <h3>工具包</h3>
-                    <p>全套AE辅助工具，提升您的工作流程效率</p>
-                    <a href="./content/downloads/index.html" class="download-btn">查看</a>
+                    <p>辅助工具集合，配合教程使用效果更佳。</p>
+                    <span class="hp-res__go">下载 →</span>
+                </a>
+
+                <a class="hp-res__item" href="./content/downloads/index.html">
+                    <span class="hp-res__icon">
+                        <img src="./assets/images/home/res-software.jpg" alt="软件">
+                    </span>
+                    <h3>软件</h3>
+                    <p>影视后期常用工具软件与配套资源。</p>
+                    <span class="hp-res__go">下载 →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ========== 第四个内容区：学习路径 ========== -->
+        <section class="hp-sec hp-sec--path">
+            <div class="hp-sec__head">
+                <span class="hp-sec__eyebrow">学习路径</span>
+                <h2>从表达式到桌面软件的三阶段</h2>
+                <p>这条路线对应本站的主力方向，帮你判断当前该往哪走。</p>
+            </div>
+
+            <div class="hp-steps">
+                <div class="hp-step">
+                    <span class="hp-step__tag">&gt; step_01</span>
+                    <h3>表达式打底</h3>
+                    <p>先掌握表达式的基本语法与常用写法，让日常动画和重复操作跑起来。</p>
+                </div>
+
+                <div class="hp-step">
+                    <span class="hp-step__tag">&gt; step_02</span>
+                    <h3>脚本与自动化</h3>
+                    <p>用 ExtendScript 把重复劳动交给代码，开始写自己的小工具。</p>
+                </div>
+
+                <div class="hp-step">
+                    <span class="hp-step__tag">&gt; step_03</span>
+                    <h3>插件与桌面软件</h3>
+                    <p>把工作流封装成 UXP 插件或桌面应用，形成完整的效率工具链。</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 更多文章 -->
-    <section class="container">
-        <div class="section-title">
-            <span>最新教程</span>
-            <!-- <a href="articles.html" class="view-all">查看全部</a> -->
-        </div>
+        <!-- ========== 第五个内容区：课程推荐 ========== -->
+        <section class="hp-courses-sec">
+            <div class="hp-courses">
+                <div class="hp-courses__head">
+                    <h2>四套课程，表达式到插件全覆盖</h2>
+                    <p>按方向选择，从基础到实战，每一步都有完整路径。</p>
+                </div>
 
-        <div class="articles-grid">
-            <!-- 文章卡片 6 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-effects/eff_detail_001.html">
-                        <img src="./assets/images/home/LatestTutorial_20250101.jpg" alt="视觉效果">
+                <div class="hp-courses__grid">
+                    <!-- 课程链接可替换为实际课程购买页 -->
+                    <a class="hp-course" href="./content/ae-expressions/index.html">
+                        <span class="hp-course__tag">course_01</span>
+                        <h3>AE 表达式课程</h3>
+                        <p>从语法基础到复杂联动，用表达式替代重复关键帧。</p>
+                        <span class="hp-course__go">查看课程 →</span>
                     </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">视觉效果</span>
-                    <h3><a href="./content/ae-effects/eff_detail_001.html">摄像机运镜技巧：伏羲驯六畜</a></h3>
-                    <p>展示如何通过AE摄像机以及相关技巧制作丝滑流畅的运镜效果...</p>
-                    <a href="./content/ae-effects/eff_detail_001.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2025-07-08</span>
-                    </div>
-                </div>
-            </article>
 
-            <!-- 文章卡片 7 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-scripting/src_basic_001.html">
-                        <img src="./assets/images/home/LatestTutorial_20250102.jpg" alt="脚本开发">
+                    <a class="hp-course" href="./content/ae-scripting/index.html">
+                        <span class="hp-course__tag">course_02</span>
+                        <h3>AE 脚本开发课程</h3>
+                        <p>ExtendScript 系统教学，把批量处理与工程整理交给脚本。</p>
+                        <span class="hp-course__go">查看课程 →</span>
                     </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">脚本开发</span>
-                    <h3><a href="./content/ae-scripting/src_basic_001.html">AE脚本开发入门到精通介绍篇</a></h3>
-                    <p>介绍本套AE脚本开发教程目录结构，引导用户由浅入深去学习...</p>
-                    <a href="./content/ae-scripting/src_basic_001.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2024-09-20</span>
-                    </div>
-                </div>
-            </article>
 
-            <!-- 文章卡片 8 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-expressions/exp_basic_002.html">
-                        <img src="./assets/images/home/LatestTutorial_20250103.jpg" alt="表达式">
+                    <a class="hp-course" href="./content/ae-plugins/index.html">
+                        <span class="hp-course__tag">course_03</span>
+                        <h3>UXP 插件开发课程 · AE</h3>
+                        <p>面向 After Effects 的 UXP 插件开发，从界面设计到打包发布。</p>
+                        <span class="hp-course__go">查看课程 →</span>
                     </a>
-                </div>
-                <div class="card-content">
-                    <span class="category">表达式</span>
-                    <h3><a href="./content/ae-expressions/exp_basic_002.html">表达式保姆级教程之导言</a></h3>
-                    <p>介绍本套表达式教程内容结构、所需要的知识储备以及相应的交流路径...</p>
-                    <a href="./content/ae-expressions/exp_basic_002.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2024-09-15</span>
-                    </div>
-                </div>
-            </article>
 
-            <!-- 文章卡片 9 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-expressions/exp_basic_001.html">
-                        <img src="./assets/images/home/LatestTutorial_20250104.jpg" alt="表达式">
+                    <a class="hp-course" href="./content/ae-plugins/index.html">
+                        <span class="hp-course__tag">course_04</span>
+                        <h3>UXP 插件开发课程 · PR</h3>
+                        <p>面向 Premiere Pro 的 UXP 插件开发，独立的一套宿主方向。</p>
+                        <span class="hp-course__go">查看课程 →</span>
                     </a>
                 </div>
-                <div class="card-content">
-                    <span class="category">表达式</span>
-                    <h3><a href="./content/ae-expressions/exp_basic_001.html">表达式保姆级教程之片头</a></h3>
-                    <p>学习如何使用表达式创建复杂的动态动画效果，提升项目水平...</p>
-                    <a href="./content/ae-expressions/exp_basic_001.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2024-09-10</span>
-                    </div>
-                </div>
-            </article>
 
-            <!-- 文章卡片 10 -->
-            <article class="article-card">
-                <div class="card-img">
-                    <a href="./content/ae-scripting/src_basic_002.html">
-                        <img src="./assets/images/home/LatestTutorial_20250105.jpg" alt="脚本开发">
+                <!-- 其他入口 -->
+                <div class="hp-courses__more">
+                    <a href="./contact.html" target="_blank" rel="noopener">
+                        更多课程筹备中 <span>→</span>
                     </a>
                 </div>
-                <div class="card-content">
-                    <span class="category">脚本开发</span>
-                    <h3><a href="./content/ae-scripting/src_basic_002.html">AE脚本开发入门到精通第一章第一节</a></h3>
-                    <p>介绍什么是ExtendScript以及学习AE脚本开发需要的知识基础...</p>
-                    <a href="./content/ae-scripting/src_basic_002.html" class="read-more">
-                        阅读更多
-                        <svg class="read-more-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-                        </svg>
-                    </a>
-                    <div class="card-meta">
-                        <span>2024-09-05</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
+            </div>
+        </section>
 
-    <!-- 页脚 -->
+    </main>
+
     <div data-include-footer="templates/footer.html"></div>
 
-    <!-- JavaScript文件 -->
     <script src="js/main.js"></script>
     <script src="js/home.js"></script>
     <script src="js/include-header.js"></script>

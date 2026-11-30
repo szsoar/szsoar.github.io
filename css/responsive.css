@@ -80,17 +80,20 @@
 
   .search-bar {
     flex-direction: column;
-    border-radius: 12px;
+    gap: 6px;
   }
 
   .search-bar input {
-    padding: 1rem;
+    padding: 0 18px;
+    height: 48px;
     width: 100%;
   }
 
   .search-bar button {
-    border-radius: 0;
-    padding: 1rem;
+    border-radius: 11px;
+    padding: 0 18px;
+    height: 48px;
+    width: 100%;
   }
 
   .featured-content {

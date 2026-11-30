@@ -1,24 +1,4 @@
 /* CSS变量定义 */
-/* :root {
-  --primary: #ffffff;
-  --secondary: #f8f9fa;
-  --accent: #4e6ef2;
-  --accent-dark: #3b5be3;
-  --text: #333333;
-  --text-secondary: #666666;
-  --card-bg: #ffffff;
-  --card-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-  --transition: all 0.3s ease;
-  --border: 1px solid #eaeaea;
-}
-
-body {
-  background-color: var(--primary);
-  color: var(--text);
-  line-height: 1.6;
-} */
-
-
 :root {
   --primary: #ffffff;
   --secondary: #f8f9fa;
