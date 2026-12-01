@@ -101,7 +101,7 @@ const aeScriptingArticles = [
   },
   {
     id: 12,
-    title: "预合成助手 PreComp Assistant v2.0",
+    title: "预合成助手 v2.0 PreComp Assistant",
     category: "原创脚本",
     description: "一款可以预合成和解预合成的脚本工具",
     image: "../../assets/images/scr/detail_007.jpg",

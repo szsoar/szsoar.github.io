@@ -510,7 +510,7 @@ const downloadsData = [
   },
   {
     id: 405,
-    title: "Adobe软件语言切换工具 AppLangSwitcher v1.0.0",
+    title: "软件语言切换工具 v1.0.0 AppLangSwitcher",
     category: "software",
     description: "AppLangSwitcher 是一款 Windows 桌面工具，用于快速切换 Adobe 系列软件的界面语言。勾选目标软件、选择语言，一键即可完成切换。",
     icon: "🌐",

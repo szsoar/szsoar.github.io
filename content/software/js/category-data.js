@@ -2,7 +2,7 @@
 const softwareArticles = [
   {
     id: 1,
-    title: "脚本UI设计器 ScriptUI Designer v1.0.0",
+    title: "脚本UI设计器 v1.0.0 ScriptUI Designer",
     category: "软件指南",
     description: "",
     image: "../../assets/images/sof/detail_001.jpg",
@@ -47,7 +47,7 @@ const softwareArticles = [
   },
   {
     id: 6,
-    title: "全量英文词汇学习软件 WordForge使用指南",
+    title: "全量英文词汇学习软件 WordForge v1.0",
     category: "软件指南",
     description: "",
     image: "../../assets/images/sof/detail_006.jpg",
@@ -74,7 +74,7 @@ const softwareArticles = [
   },
   {
     id: 9,
-    title: "脚本UI设计器 ScriptUI Designer v2.0.0",
+    title: "脚本UI设计器 v2.0.0 ScriptUI Designer",
     category: "软件指南",
     description: "",
     image: "../../assets/images/sof/detail_009.jpg",

@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function () {
   console.log('DOM loaded, initializing category page...');
 
   // 分页配置
-  const itemsPerPage = 10;
+  const itemsPerPage = 5;
   let currentPage = 1;
   const totalPages = Math.ceil(aeEffectsArticles.length / itemsPerPage);
 
