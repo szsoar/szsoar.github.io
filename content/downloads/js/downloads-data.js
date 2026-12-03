@@ -259,9 +259,9 @@ const downloadsData = [
   },
   {
     id: 17,
-    title: "潮涌排行动画生成器 TideRankGenerator v1.0",
+    title: "潮涌排行动画生成器 TideRankGenerator",
     category: "script",
-    description: "潮涌排行动画生成器 (TideRankGenerator) 是一个 AE 脚本，用来把 CSV 表格数据一键在AE中生成动态排行条形图动画。只需要准备一份表格,脚本会自动生成",
+    description: "潮涌排行动画生成器 (TideRankGenerator v1.0) 是一个 AE 脚本，用来把 CSV 表格数据一键在AE中生成动态排行条形图动画。只需要准备一份表格,脚本会自动生成",
     icon: "📊",
     fileSize: "1.2 MB",
     version: "原创脚本",
@@ -272,6 +272,22 @@ const downloadsData = [
     priceType: "收费",
     price: "¥35.00",
     qrCode: "../../assets/images/qq_image.png"
+  },
+  {
+    id: 18,
+    title: "焦点视窗定点推拉 PanPivot v1.0",
+    category: "script",
+    description: "焦点视窗定点推拉 (PanPivot v1.0) 是一款AE脚本，它能够对视频、录屏、预合成等图层做定点放大与平移，适合解说、教程、软件演示等需要引导观众视线的视频。",
+    icon: "🔭",
+    fileSize: "1.0 MB",
+    version: "原创脚本",
+    downloadCount: 349,
+    url: "https://pan.baidu.com/s/1LqV7dBjhctKGo9RwZUnz6A?pwd=ij98",
+    detailUrl: "../ae-scripting/scr_detail_012.html",
+    date: "2026-12-03",
+    priceType: "免费",
+    price: "免费",
+    qrCode: ""
   },
 
   // ==================== 表达式分类  ====================

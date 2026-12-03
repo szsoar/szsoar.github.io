@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AE极客工坊 - 文章详情</title>
+
+    <link rel="stylesheet" href="../../css/reset.css">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/header.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/common.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/article-detail.css">
+
+    <script>
+        var _hmt = _hmt || [];
+        (function () {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?edee0718cc500c919471d2aaa92877f6";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+
+</head>
+
+<body>
+
+    <div data-include-header="../../templates/header.html"></div>
+
+    <main class="article-detail-container">
+        <div class="article-header">
+            <h1 class="article-title">焦点视窗定点推拉</h1>
+            <h2>PanPivot v1.0</h2>
+            <div class="article-meta">
+                <div class="article-author">
+                    <span>作者: 老胡</span>
+                </div>
+                <div class="article-date">
+                    <span>发布日期: 2026-12-03</span>
+                </div>
+                <div class="article-category">
+                    <span>分类: 原创脚本</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+
+            <!--  ========== 方式 1：B站嵌入 ========== -->
+            <!-- <div class="video-player">
+                <div class="video-header">视频教程</div>
+                <div class="video-wrapper">
+                    <iframe class="bilibili-iframe"
+                        src="https://player.bilibili.com/player.html?"
+                        scrolling="no" allowfullscreen="true">
+                    </iframe>
+                </div>
+                <div class="video-note">
+                    提示: 若视频无法播放请检查网络并联系我们解决！
+                </div>
+            </div> -->
+
+            <!-- ========== 方式 2：AcFun嵌入 ========== -->
+            <div class="video-player">
+                <div class="video-header">视频教程</div>
+                <div class="video-wrapper">
+                    <iframe class="acfun-iframe" src="https://www.acfun.cn/player/ac49045124" scrolling="no"
+                        allowfullscreen="true">
+                    </iframe>
+                </div>
+                <div class="video-note">
+                    提示: 若视频无法播放请检查网络并联系我们解决！
+                </div>
+            </div>
+
+        </div>
+
+        <div class="article-content">
+            <div class="markdown-content">
+                <!-- 这里可以放置由Markdown转换的HTML内容(开始部分) -->
+
+                <p>
+                    <strong>焦点视窗定点推拉 PanPivot v1.0</strong> 是一款AE脚本，它能够对视频、录屏、预合成等图层做定点放大与平移，适合解说、教程、软件演示等需要引导观众视线的视频。
+                </p>
+                <p>
+                <ul>
+                    <li>一键把图层搭建成“锚点驱动”的推拉结构；</li>
+                    <li>提供九宫格定点：左上、上中、右上、左中、中心、右中、左下、下中、右下；</li>
+                    <li>点一下按钮，就在当前时间自动打缩放和锚点关键帧；</li>
+                    <li>支持“按当前锚点打点”，对九宫格以外的任意位置做聚焦；</li>
+                    <li>可选自动缓动，过渡更柔和；</li>
+                    <li>可选底部黑条，避免录屏任务栏被放大。</li>
+                </ul>
+                </p>
+                <p>
+                    <strong>注意：</strong> 本脚本是“原位放大”——锚点在哪，那个点就固定在合成的原坐标上。它适合“局部放大但保持构图”，不会把主体硬拉到画面中心。
+                </p>
+                <p>本脚本为<strong>免费脚本</strong>，供个人学习与创作使用，请勿用于商业倒卖……后续更新视情况而定。</p>
+                <p>
+                    <a href="https://pan.baidu.com/s/1LqV7dBjhctKGo9RwZUnz6A?pwd=ij98" target="_blank" rel="noopener"
+                        style="display:inline-block;padding:10px 20px;background:#2b6cf6;color:#fff;border-radius:8px;text-decoration:none;font-weight:500;">📥
+                        百度网盘下载（提取码：ij98）</a>
+                </p>
+                <p>若上方链接无法下载，请前往导航栏的「资源下载」获取。</p>
+
+
+                <!-- 放置的Markdown转换的HTML内容(到这里结束) -->
+            </div>
+        </div>
+    </main>
+
+    <div data-include-footer="../../templates/footer.html"></div>
+    <script src="../../js/include-header.js"></script>
+    <script src="../../js/include-footer.js"></script>
+    <script src="../../js/video-player-handler.js"></script>
+    <script src="../../js/widget.js"></script>
+
+</body>
+
+</html>

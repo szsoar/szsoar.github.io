@@ -144,4 +144,13 @@ const aeScriptingArticles = [
     url: "scr_detail_011.html",
     date: "2026-10-11"
   },
+  {
+    id: 17,
+    title: "焦点视窗定点推拉 PanPivot v1.0",
+    category: "原创脚本",
+    description: "一款能够对视频、录屏等图层做定点放大与平移，引导观众视线。",
+    image: "../../assets/images/scr/detail_012.jpg",
+    url: "scr_detail_012.html",
+    date: "2026-12-03"
+  },
 ];

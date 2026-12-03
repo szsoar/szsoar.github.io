@@ -366,7 +366,7 @@ window.mockDatabase = {
     },
     {
       "id": 12,
-      "title": "预合成助手 PreComp Assistant v2.0",
+      "title": "预合成助手 v2.0 PreComp Assistant",
       "category": "scripting",
       "categoryName": "AE脚本",
       "date": "2025-10-27",
@@ -413,6 +413,16 @@ window.mockDatabase = {
       "description": "一款用来把 CSV 表格数据一键在AE中生成动态排行条形图动画",
       "content": "",
       "url": "./content/ae-scripting/scr_detail_011.html"
+    },
+    {
+      "id": 17,
+      "title": "焦点视窗定点推拉 PanPivot v1.0",
+      "category": "scripting",
+      "categoryName": "AE脚本",
+      "date": "2026-12-03",
+      "description": "一款能够对视频、录屏等图层做定点放大与平移，引导观众视线。",
+      "content": "",
+      "url": "./content/ae-scripting/scr_detail_012.html"
     }
   ],
   "插件": [
@@ -430,7 +440,7 @@ window.mockDatabase = {
   "软件": [
     {
       "id": 1,
-      "title": "脚本UI设计器 ScriptUI Designer v1.0.0",
+      "title": "脚本UI设计器 v1.0.0 ScriptUI Designer",
       "category": "software",
       "categoryName": "软件指南",
       "date": "2025-10-29",
@@ -480,7 +490,7 @@ window.mockDatabase = {
     },
     {
       "id": 6,
-      "title": "全量英文词汇学习软件 WordForge使用指南",
+      "title": "全量英文词汇学习软件 WordForge v1.0",
       "category": "software",
       "categoryName": "软件指南",
       "date": "2026-09-28",
@@ -510,7 +520,7 @@ window.mockDatabase = {
     },
     {
       "id": 9,
-      "title": "脚本UI设计器 ScriptUI Designer v2.0.0",
+      "title": "脚本UI设计器 v2.0.0 ScriptUI Designer",
       "category": "software",
       "categoryName": "软件指南",
       "date": "2026-11-30",
@@ -730,16 +740,29 @@ window.mockDatabase = {
     },
     {
       "id": 17,
-      "title": "潮涌排行动画生成器 TideRankGenerator v1.0",
+      "title": "潮涌排行动画生成器 TideRankGenerator",
       "category": "downloads",
       "categoryName": "资源下载",
-      "description": "潮涌排行动画生成器 (TideRankGenerator) 是一个 AE 脚本，用来把 CSV 表格数据一键在AE中生成动态排行条形图动画。只需要准备一份表格,脚本会自动生成",
+      "description": "潮涌排行动画生成器 (TideRankGenerator v1.0) 是一个 AE 脚本，用来把 CSV 表格数据一键在AE中生成动态排行条形图动画。只需要准备一份表格,脚本会自动生成",
       "size": "1.2 MB",
       "downloads": 152,
       "type": "script",
       "url": "https://pan.baidu.com/s/1Oiqu3mfMkYqhZXHz-pFvGQ?pwd=uqrk",
       "detailUrl": "../ae-scripting/scr_detail_011.html",
       "date": "2026-10-11"
+    },
+    {
+      "id": 18,
+      "title": "焦点视窗定点推拉 PanPivot v1.0",
+      "category": "downloads",
+      "categoryName": "资源下载",
+      "description": "焦点视窗定点推拉 (PanPivot v1.0) 是一款AE脚本，它能够对视频、录屏、预合成等图层做定点放大与平移，适合解说、教程、软件演示等需要引导观众视线的视频。",
+      "size": "1.0 MB",
+      "downloads": 349,
+      "type": "script",
+      "url": "https://pan.baidu.com/s/1LqV7dBjhctKGo9RwZUnz6A?pwd=ij98",
+      "detailUrl": "../ae-scripting/scr_detail_012.html",
+      "date": "2026-12-03"
     },
     {
       "id": 101,
@@ -925,7 +948,7 @@ window.mockDatabase = {
     },
     {
       "id": 405,
-      "title": "Adobe软件语言切换工具 AppLangSwitcher v1.0.0",
+      "title": "软件语言切换工具 v1.0.0 AppLangSwitcher",
       "category": "downloads",
       "categoryName": "资源下载",
       "description": "AppLangSwitcher 是一款 Windows 桌面工具，用于快速切换 Adobe 系列软件的界面语言。勾选目标软件、选择语言，一键即可完成切换。",
