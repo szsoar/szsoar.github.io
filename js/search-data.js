@@ -527,6 +527,16 @@ window.mockDatabase = {
       "description": "",
       "content": "",
       "url": "./content/software/sof_detail_009.html"
+    },
+    {
+      "id": 10,
+      "title": "脚本UI设计器 v3.0.0 ScriptUI Designer",
+      "category": "software",
+      "categoryName": "软件指南",
+      "date": "2026-12-05",
+      "description": "",
+      "content": "",
+      "url": "./content/software/sof_detail_010.html"
     }
   ],
   "下载": [
@@ -979,7 +989,7 @@ window.mockDatabase = {
       "categoryName": "资源下载",
       "description": "声梭v1.0是一款专为视频创作者、播客和Vlogger打造的背景音乐生成器。它不依赖庞大臃肿的AI模型，完全通过底层的数学算法与音频合成技术，就能生成零版权风险原创BGM。",
       "size": "110 MB",
-      "downloads": 1975,
+      "downloads": 1996,
       "type": "software",
       "url": "https://pan.baidu.com/s/1uL-lOF_1F3psXcEicqABCg?pwd=fqi5",
       "detailUrl": "../software/sof_detail_007.html",
@@ -992,7 +1002,7 @@ window.mockDatabase = {
       "categoryName": "资源下载",
       "description": "声梭v2.0专业版是一款专为视频创作者、播客和Vlogger打造的背景音乐生成器。我们在1.0版本基础上从底层引擎到交互界面进行彻底重构。为你带来了真正专业级的编曲体验。",
       "size": "115 MB",
-      "downloads": 1059,
+      "downloads": 1543,
       "type": "software",
       "url": "https://pan.baidu.com/s/14l5qiok3aXjQtZ5RIvtD9g?pwd=1g4h",
       "detailUrl": "../software/sof_detail_008.html",
@@ -1004,12 +1014,25 @@ window.mockDatabase = {
       "category": "downloads",
       "categoryName": "资源下载",
       "description": "ScriptUI Designer是一款专业的脚本用户界面设计器，能够帮助用户快速设计脚本的UI界面，并导出为jsx。本次更新涉及授权方式调整、程序稳定性加固，以及多项界面与功能改进。",
-      "size": "86 MB",
-      "downloads": 549,
+      "size": "83 MB",
+      "downloads": 561,
       "type": "software",
       "url": "https://pan.baidu.com/s/1EejGHz_1M1gpg4l7qGMNyA?pwd=rtxz",
       "detailUrl": "../software/sof_detail_009.html",
       "date": "2026-11-30"
+    },
+    {
+      "id": 410,
+      "title": "ScriptUI设计器 ScriptUI Designer v3.0.0 Trial",
+      "category": "downloads",
+      "categoryName": "资源下载",
+      "description": "ScriptUI Designer能够帮助用户快速设计脚本的 UI 界面，并导出为 jsx。本次发布 3.0 免费试用版，开放全部设计功能，导出与图片嵌入需完整版支持，完整版计划 2027 年 1 月发布。",
+      "size": "85 MB",
+      "downloads": 668,
+      "type": "software",
+      "url": "https://pan.baidu.com/s/15Fbu1yt4P-9gw5MqeP_pHw?pwd=tc3c",
+      "detailUrl": "../software/sof_detail_010.html",
+      "date": "2026-12-05"
     },
     {
       "id": 501,

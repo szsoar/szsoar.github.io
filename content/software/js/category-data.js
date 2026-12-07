@@ -81,4 +81,13 @@ const softwareArticles = [
     url: "sof_detail_009.html",
     date: "2026-11-30"
   },
+  {
+    id: 10,
+    title: "脚本UI设计器 v3.0.0 ScriptUI Designer",
+    category: "软件指南",
+    description: "",
+    image: "../../assets/images/sof/detail_010.jpg",
+    url: "sof_detail_010.html",
+    date: "2026-12-05"
+  },
 ];
